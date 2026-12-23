@@ -1,0 +1,1 @@
+# Spline-Based-Nonparametric-Regression-under-a-Covariate-Dependent-Lindley-Distribution-New-
